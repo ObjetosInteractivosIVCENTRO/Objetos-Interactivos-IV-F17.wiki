@@ -18,4 +18,6 @@
    2. No es necesario llamar a la función **TakeScreen** si el jugador se encuentra en _WinnerCanvas_ / _LoserCanvas_ / _WelcomeCanvas_
 6. Agregar un **Timer** que registre el tiempo que le toma a un jugador terminar el laberinto.
    1. Mostrar el tiempo en un cuadro de texto.
+   _Hint:_ Se ha agregado una función **ExampleTimer()** donde se muestra un ejemplo de cómo medir el tiempo entre eventos.
 7. Se entregará también el código para revisión. Cuiden el nombre de sus variables y su sintaxis.
+   1. Se valorará negativamente si la consola muestra _Warnings_ al correr el programa.
