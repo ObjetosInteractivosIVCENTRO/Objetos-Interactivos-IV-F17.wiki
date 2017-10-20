@@ -15,6 +15,7 @@
    3.  Diseñar un _arte_ para dicho **Botón**.
 5. Terminar la lógica del juego. Por ejemplo:
    1. Ya no es necesario que se siga llamando a _":-:-: GAME OVER :-:-:"_ o _":-:-: YOU WIN !!! :-:-:"_ si ya se ha hecho una vez.
-   2. No es necesario llamar a la función **TakeScreen** si el jugador de encuentra en _WinnerCanvas_ / _LoserCanvas_ / _WelcomeCanvas_
-
-6. Se entregará también el código para revisión. Cuiden el nombre de sus variables y su sintaxis.
+   2. No es necesario llamar a la función **TakeScreen** si el jugador se encuentra en _WinnerCanvas_ / _LoserCanvas_ / _WelcomeCanvas_
+6. Agregar un **Timer** que registre el tiempo que le toma a un jugador terminar el laberinto.
+   1. Mostrar el tiempo en un cuadro de texto.
+7. Se entregará también el código para revisión. Cuiden el nombre de sus variables y su sintaxis.
